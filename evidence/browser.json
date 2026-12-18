@@ -1,0 +1,107 @@
+{
+  "client": "Chromium with real in-memory GenLayer JS signers in an isolated integration build",
+  "chainId": 61999,
+  "steps": [
+    {
+      "hash": "0x0409e0b8a0288ada022af3895e29d1bd74dd4a0cf0c22e29c9667ff8564fcb41",
+      "key": "0xd789d7b4ab791ef43d1e29c4a570f274ebd13780/3421072138",
+      "sender": "0xd789d7b4ab791ef43d1e29c4a570f274ebd13780",
+      "method": "deliver",
+      "args": [
+        3421072138,
+        "0x91077dfa47a2e9b5624427654fbd897c9e21d82b",
+        "1441164426",
+        "Come Together\nSomething\nMaxwell's Silver Hammer\nOh! Darling",
+        1250
+      ],
+      "receipt": {
+        "status": "FINALIZED",
+        "consensus": "MAJORITY_AGREE",
+        "execution": "SUCCESS"
+      }
+    },
+    {
+      "hash": "0xcd3805b8e695a37a4462efe7a655face2fec2f49664bb63d1e2fce32b89449b8",
+      "key": "0xd789d7b4ab791ef43d1e29c4a570f274ebd13780/3421072138",
+      "sender": "0x91077dfa47a2e9b5624427654fbd897c9e21d82b",
+      "method": "challenge",
+      "args": [
+        "0xd789d7b4ab791ef43d1e29c4a570f274ebd13780/3421072138",
+        2
+      ],
+      "receipt": {
+        "status": "FINALIZED",
+        "consensus": "MAJORITY_AGREE",
+        "execution": "SUCCESS"
+      }
+    },
+    {
+      "hash": "0x0d951b4ced38a494e120602a11977b228390b4830cb227cecd36f2a9ceeeba79",
+      "key": "0xd789d7b4ab791ef43d1e29c4a570f274ebd13780/3421072138",
+      "sender": "0x91077dfa47a2e9b5624427654fbd897c9e21d82b",
+      "method": "resolve",
+      "args": [
+        "0xd789d7b4ab791ef43d1e29c4a570f274ebd13780/3421072138"
+      ],
+      "receipt": {
+        "status": "FINALIZED",
+        "consensus": "MAJORITY_AGREE",
+        "execution": "SUCCESS"
+      }
+    }
+  ],
+  "funding": [
+    {
+      "address": "0xD789D7b4Ab791eF43d1E29c4a570f274eBD13780",
+      "hash": "0x0aeb0bb2aaf0723bc18d799a939b081d31e3438607dafea555f47ae7f8732e2c"
+    },
+    {
+      "address": "0x91077dFA47A2e9b5624427654fBD897c9e21d82B",
+      "hash": "0x1f811e11fed3e964e75e25b9df844d4dd0e36ef63415611040b3568325899421"
+    }
+  ],
+  "address": "0x3847Ce5459b166cdf3F82f4812c40EF86301448C",
+  "final": {
+    "album": "1441164426",
+    "client": "0x91077dfa47a2e9b5624427654fbd897c9e21d82b",
+    "credit": 0,
+    "defects": [],
+    "gross": 5000,
+    "key": "0xd789d7b4ab791ef43d1e29c4a570f274ebd13780/3421072138",
+    "owner": "0xd789d7b4ab791ef43d1e29c4a570f274ebd13780",
+    "payable": 5000,
+    "position": 2,
+    "rate": 1250,
+    "reference": {
+      "artist": "The Beatles",
+      "title": "Abbey Road (Remastered)",
+      "tracks": [
+        {
+          "id": 1441164430,
+          "name": "Come Together"
+        },
+        {
+          "id": 1441164582,
+          "name": "Something"
+        },
+        {
+          "id": 1441164584,
+          "name": "Maxwell's Silver Hammer"
+        },
+        {
+          "id": 1441164585,
+          "name": "Oh! Darling"
+        }
+      ]
+    },
+    "resolver": "0x91077dfa47a2e9b5624427654fbd897c9e21d82b",
+    "source": "https://itunes.apple.com/lookup?id=1441164426&entity=song&country=us",
+    "state": "UPHELD",
+    "titles": [
+      "Come Together",
+      "Something",
+      "Maxwell's Silver Hammer",
+      "Oh! Darling"
+    ]
+  }
+}

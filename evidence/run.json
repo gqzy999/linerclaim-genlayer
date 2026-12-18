@@ -1,0 +1,266 @@
+{
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "sourceSha256": "1f225fa0d40bdc303e45984ce07a711657b7919cb89f6cd5b7153d23ec729f19",
+  "owner": "0xc10538d30bdb17e108078df3f4d8850051087316",
+  "delegate": "0x7ea84e55158e77d66a39ba48dcc866b77989bfbe",
+  "steps": {
+    "deployment": {
+      "method": "deploy",
+      "args": [],
+      "sender": "0xc10538d30bdb17e108078df3f4d8850051087316",
+      "feeDeposit": "100000000000010352",
+      "hash": "0xebc0c62009fbd6b43c49b6cfcda4089691164f90960be5ea471d016251868789",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "address": "0x3847Ce5459b166cdf3F82f4812c40EF86301448C",
+        "sourceVerified": true
+      },
+      "verified": true
+    },
+    "invoice": {
+      "method": "deliver",
+      "args": [
+        1,
+        "0x7ea84e55158e77d66a39ba48dcc866b77989bfbe",
+        "1440833098",
+        "Love Me Do\nFrom Me To You\nShe Loves Me\nI Want to Hold Your Hand\nYesterday\nA Hard Day's Night",
+        1250
+      ],
+      "sender": "0xc10538d30bdb17e108078df3f4d8850051087316",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x17f175670dea151e45ec7da0a63dee2c740cf95fb9dadb6330f0049214bb7145",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "album": "1440833098",
+        "client": "0x7ea84e55158e77d66a39ba48dcc866b77989bfbe",
+        "gross": 7500,
+        "key": "0xc10538d30bdb17e108078df3f4d8850051087316/1",
+        "owner": "0xc10538d30bdb17e108078df3f4d8850051087316",
+        "rate": 1250,
+        "state": "DELIVERED",
+        "titles": [
+          "Love Me Do",
+          "From Me To You",
+          "She Loves Me",
+          "I Want to Hold Your Hand",
+          "Yesterday",
+          "A Hard Day's Night"
+        ]
+      },
+      "verified": true
+    },
+    "wrongParty": {
+      "method": "challenge",
+      "args": [
+        "0xc10538d30bdb17e108078df3f4d8850051087316/1",
+        3
+      ],
+      "sender": "0xc10538d30bdb17e108078df3f4d8850051087316",
+      "feeDeposit": "100000000000010352",
+      "hash": "0xbb4342394f9daf82fa988ac37b8ec47bafc4e21adb068d9a38b07a138d285bba",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "CLIENT_ONLY",
+      "readback": {
+        "album": "1440833098",
+        "client": "0x7ea84e55158e77d66a39ba48dcc866b77989bfbe",
+        "gross": 7500,
+        "key": "0xc10538d30bdb17e108078df3f4d8850051087316/1",
+        "owner": "0xc10538d30bdb17e108078df3f4d8850051087316",
+        "rate": 1250,
+        "state": "DELIVERED",
+        "titles": [
+          "Love Me Do",
+          "From Me To You",
+          "She Loves Me",
+          "I Want to Hold Your Hand",
+          "Yesterday",
+          "A Hard Day's Night"
+        ]
+      },
+      "verified": true
+    },
+    "dispute": {
+      "method": "challenge",
+      "args": [
+        "0xc10538d30bdb17e108078df3f4d8850051087316/1",
+        3
+      ],
+      "sender": "0x7ea84e55158e77d66a39ba48dcc866b77989bfbe",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x8d698bc9f21993b38b3f6b1432a6295b635dae8ace61fc7906c2d272048b78b4",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "album": "1440833098",
+        "client": "0x7ea84e55158e77d66a39ba48dcc866b77989bfbe",
+        "gross": 7500,
+        "key": "0xc10538d30bdb17e108078df3f4d8850051087316/1",
+        "owner": "0xc10538d30bdb17e108078df3f4d8850051087316",
+        "position": 3,
+        "rate": 1250,
+        "state": "DISPUTED",
+        "titles": [
+          "Love Me Do",
+          "From Me To You",
+          "She Loves Me",
+          "I Want to Hold Your Hand",
+          "Yesterday",
+          "A Hard Day's Night"
+        ]
+      },
+      "verified": true
+    },
+    "decision": {
+      "method": "resolve",
+      "args": [
+        "0xc10538d30bdb17e108078df3f4d8850051087316/1"
+      ],
+      "sender": "0xc10538d30bdb17e108078df3f4d8850051087316",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x83aa44f394154aa75c4cc4f70216ea47c80c35e5688df6a083a39cbaead5b5bc",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "album": "1440833098",
+        "client": "0x7ea84e55158e77d66a39ba48dcc866b77989bfbe",
+        "credit": 2500,
+        "defects": [
+          3,
+          5
+        ],
+        "gross": 7500,
+        "key": "0xc10538d30bdb17e108078df3f4d8850051087316/1",
+        "owner": "0xc10538d30bdb17e108078df3f4d8850051087316",
+        "payable": 5000,
+        "position": 3,
+        "rate": 1250,
+        "reference": {
+          "artist": "The Beatles",
+          "title": "1",
+          "tracks": [
+            {
+              "id": 1440833334,
+              "name": "Love Me Do"
+            },
+            {
+              "id": 1440833534,
+              "name": "From Me to You"
+            },
+            {
+              "id": 1440833539,
+              "name": "She Loves You"
+            },
+            {
+              "id": 1440833542,
+              "name": "I Want to Hold Your Hand"
+            },
+            {
+              "id": 1440833543,
+              "name": "Can't Buy Me Love"
+            },
+            {
+              "id": 1440833544,
+              "name": "A Hard Day's Night"
+            }
+          ]
+        },
+        "resolver": "0xc10538d30bdb17e108078df3f4d8850051087316",
+        "source": "https://itunes.apple.com/lookup?id=1440833098&entity=song&country=us",
+        "state": "CREDIT",
+        "titles": [
+          "Love Me Do",
+          "From Me To You",
+          "She Loves Me",
+          "I Want to Hold Your Hand",
+          "Yesterday",
+          "A Hard Day's Night"
+        ]
+      },
+      "verified": true
+    },
+    "replay": {
+      "method": "resolve",
+      "args": [
+        "0xc10538d30bdb17e108078df3f4d8850051087316/1"
+      ],
+      "sender": "0x7ea84e55158e77d66a39ba48dcc866b77989bfbe",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x74c88cdfd7293527f045311962e9d17df94678ee24d9287e3ba4d76fc8ec0027",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "NOT_DISPUTED",
+      "readback": {
+        "album": "1440833098",
+        "client": "0x7ea84e55158e77d66a39ba48dcc866b77989bfbe",
+        "credit": 2500,
+        "defects": [
+          3,
+          5
+        ],
+        "gross": 7500,
+        "key": "0xc10538d30bdb17e108078df3f4d8850051087316/1",
+        "owner": "0xc10538d30bdb17e108078df3f4d8850051087316",
+        "payable": 5000,
+        "position": 3,
+        "rate": 1250,
+        "reference": {
+          "artist": "The Beatles",
+          "title": "1",
+          "tracks": [
+            {
+              "id": 1440833334,
+              "name": "Love Me Do"
+            },
+            {
+              "id": 1440833534,
+              "name": "From Me to You"
+            },
+            {
+              "id": 1440833539,
+              "name": "She Loves You"
+            },
+            {
+              "id": 1440833542,
+              "name": "I Want to Hold Your Hand"
+            },
+            {
+              "id": 1440833543,
+              "name": "Can't Buy Me Love"
+            },
+            {
+              "id": 1440833544,
+              "name": "A Hard Day's Night"
+            }
+          ]
+        },
+        "resolver": "0xc10538d30bdb17e108078df3f4d8850051087316",
+        "source": "https://itunes.apple.com/lookup?id=1440833098&entity=song&country=us",
+        "state": "CREDIT",
+        "titles": [
+          "Love Me Do",
+          "From Me To You",
+          "She Loves Me",
+          "I Want to Hold Your Hand",
+          "Yesterday",
+          "A Hard Day's Night"
+        ]
+      },
+      "verified": true
+    }
+  },
+  "faucet": {
+    "0xc10538d30bdb17e108078df3f4d8850051087316": "0xa4be54d99c3335da05968a368aa243ef9fdda11c8d6b810965d53d039edd4bad",
+    "0x7ea84e55158e77d66a39ba48dcc866b77989bfbe": "0x751ef8d8465a88d17451f402d943527d46b5cf22b6adeab7e86eb8dc77fde194"
+  },
+  "address": "0x3847Ce5459b166cdf3F82f4812c40EF86301448C"
+}

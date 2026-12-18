@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Linerclaim • Credits for catalogue work</title>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./"><i></i>Linerclaim</a>
+      <nav>
+        <button id="archive">Case files</button
+        ><button class="acid" id="new">＋ File delivery</button>
+      </nav>
+    </header>
+    <main>
+      <section class="stage">
+        <div class="eyebrow"><b>01 — 08</b> / METADATA ARBITRATION</div>
+        <h1>Set the record<br /><em>straight.</em></h1>
+        <p class="intro">
+          Dispute a tracklist. GenLayer checks the US Apple catalogue and
+          credits every mismatched title.
+        </p>
+        <div class="art" aria-hidden="true">
+          <div id="disc">
+            <div><b>LC</b><span>STEREO</span></div>
+          </div>
+          <div class="sleeve">
+            <div class="top">
+              <strong>LC.</strong><span>REFERENCE<br />SERIES / US</span>
+            </div>
+            <svg id="wave" viewBox="0 0 300 200"></svg>
+            <div class="bottom"><b id="discId"></b><span>33 ⅓</span></div>
+          </div>
+        </div>
+        <div class="transport">
+          <button id="spin" aria-label="Toggle record animation">Ⅱ</button>
+          <div><strong id="album"></strong><small id="artist"></small></div>
+          <button id="share">Copy link</button>
+        </div>
+      </section>
+      <div class="right">
+        <div class="bar">
+          <span id="sync">Reading latest-final…</span
+          ><button id="wallet">Connect Wallet</button>
+        </div>
+        <article>
+          <div class="meta"><b id="number"></b><span id="state"></span></div>
+          <h2 id="heading"></h2>
+          <div id="tracks"></div>
+          <div id="bill"></div>
+          <div id="actions"></div>
+          <div class="tear"></div>
+          <div class="foot">
+            <button id="proof">View case evidence</button
+            ><button id="save">Save statement ↓</button>
+          </div>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <span>STABLE STUDIONET 61999</span
+      ><button id="about">Rules of review</button
+      ><a href="https://github.com/gqzy999/linerclaim-genlayer">Source</a>
+    </footer>
+    <dialog id="modal">
+      <button class="x" onclick="this.parentElement.close()">×</button>
+      <section id="inside"></section>
+    </dialog>
+    <dialog id="pick"></dialog>
+    <aside hidden id="progress" role="status">
+      <button id="hide">×</button><span id="message"></span>
+      <span id="receipt"></span><button id="retry">Recheck</button>
+    </aside>
+    <script type="module" src="./record.js"></script>
+  </body>
+</html>

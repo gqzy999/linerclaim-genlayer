@@ -1,0 +1,72 @@
+{
+  "address": "0x3847Ce5459b166cdf3F82f4812c40EF86301448C",
+  "record": {
+    "album": "1440833098",
+    "client": "0x7ea84e55158e77d66a39ba48dcc866b77989bfbe",
+    "credit": 2500,
+    "defects": [
+      3,
+      5
+    ],
+    "gross": 7500,
+    "key": "0xc10538d30bdb17e108078df3f4d8850051087316/1",
+    "owner": "0xc10538d30bdb17e108078df3f4d8850051087316",
+    "payable": 5000,
+    "position": 3,
+    "rate": 1250,
+    "reference": {
+      "artist": "The Beatles",
+      "title": "1",
+      "tracks": [
+        {
+          "id": 1440833334,
+          "name": "Love Me Do"
+        },
+        {
+          "id": 1440833534,
+          "name": "From Me to You"
+        },
+        {
+          "id": 1440833539,
+          "name": "She Loves You"
+        },
+        {
+          "id": 1440833542,
+          "name": "I Want to Hold Your Hand"
+        },
+        {
+          "id": 1440833543,
+          "name": "Can't Buy Me Love"
+        },
+        {
+          "id": 1440833544,
+          "name": "A Hard Day's Night"
+        }
+      ]
+    },
+    "resolver": "0xc10538d30bdb17e108078df3f4d8850051087316",
+    "source": "https://itunes.apple.com/lookup?id=1440833098&entity=song&country=us",
+    "state": "CREDIT",
+    "titles": [
+      "Love Me Do",
+      "From Me To You",
+      "She Loves Me",
+      "I Want to Hold Your Hand",
+      "Yesterday",
+      "A Hard Day's Night"
+    ]
+  },
+  "hashes": {
+    "invoice": "0x17f175670dea151e45ec7da0a63dee2c740cf95fb9dadb6330f0049214bb7145",
+    "dispute": "0x8d698bc9f21993b38b3f6b1432a6295b635dae8ace61fc7906c2d272048b78b4",
+    "decision": "0x83aa44f394154aa75c4cc4f70216ea47c80c35e5688df6a083a39cbaead5b5bc"
+  },
+  "second": {
+    "key": "0xd789d7b4ab791ef43d1e29c4a570f274ebd13780/3421072138",
+    "hashes": {
+      "1 deliver": "0x0409e0b8a0288ada022af3895e29d1bd74dd4a0cf0c22e29c9667ff8564fcb41",
+      "2 challenge": "0xcd3805b8e695a37a4462efe7a655face2fec2f49664bb63d1e2fce32b89449b8",
+      "3 resolve": "0x0d951b4ced38a494e120602a11977b228390b4830cb227cecd36f2a9ceeeba79"
+    }
+  }
+}
